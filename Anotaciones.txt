@@ -1,0 +1,6 @@
+Length: Devuelve la cantidad de espacios de memoria que existe en un arreglo
+for: estructura de repetción
+
+num[i] -> Arreglo[índice]
+int.Parse: Lo transforma de Cadena a Entero
+

@@ -1,0 +1,15 @@
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\bin\Debug\net9.0\SE11-C.exe
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\bin\Debug\net9.0\SE11-C.deps.json
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\bin\Debug\net9.0\SE11-C.runtimeconfig.json
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\bin\Debug\net9.0\SE11-C.dll
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\bin\Debug\net9.0\SE11-C.pdb
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.AssemblyInfoInputs.cache
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.AssemblyInfo.cs
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.sourcelink.json
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.dll
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\refint\SE11-C.dll
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.pdb
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\SE11-C.genruntimeconfig.cache
+C:\Users\UPN\Desktop\FA-2026-16186\SE11-C\obj\Debug\net9.0\ref\SE11-C.dll
